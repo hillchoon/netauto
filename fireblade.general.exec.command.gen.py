@@ -198,7 +198,7 @@ def main():
             # Consolidated INI format
             output_content = ""
             for host, commands in host_configs.items():
-                output_content += f"[{host}]\n"
+                output_content += f"[[{host}]]\n"
                 for cmd in commands:
                     output_content += f"{cmd}\n"
                 output_content += "\n"
@@ -215,7 +215,7 @@ def main():
             if fmt == 'i':
                 filename = f"{host}.conf"
                 file_path = os.path.join(resolved_output, filename)
-                output_content = f"[{host}]\n" + "\n".join(commands) + "\n"
+                output_content = f"[[{host}]]\n" + "\n".join(commands) + "\n"
                 with open(file_path, 'w', encoding='utf-8') as f:
                     f.write(output_content)
             else:
