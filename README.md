@@ -19,6 +19,8 @@ with below features:
 3) Simultaneous SSH up to 100 sessions.
 
 ## What's New
+### fireblade.mss v1.2.2 & fireblade.general.exec.command.gen v1.0.2 | December 15, 2026
+* minor update -- replace host identifier `[...]` with `[[...]]` to avoid conflict with JUNOS
 ### fireblade.mss v1.2.1 | November 5, 2026
 * bug fixed - - '#' in front of a fqdn line doesn't comment out all following commands for this fqdn
 ### fireblade.nettop v1.0 | October 14, 2026
