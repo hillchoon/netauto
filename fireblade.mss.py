@@ -119,7 +119,7 @@ def table_parser(filepath):
             is_comment = line.startswith('#') or line.startswith(';')
             
             # Match [hostname] anywhere in the line (e.g. '[fqdn]', '# [fqdn]', '# pending... [fqdn]')
-            header_match = re.search(r'\[\s*([^\[\]]+)\s*\]', line)
+            header_match = re.search(r'^\s*\[\[\s*([^\[\]]+?)\s*\]\]\s*$', line)
             if header_match:
                 hostname = header_match.group(1).strip()
                 # If the line is commented out, or the bracketed name starts with '#', disable tracking
